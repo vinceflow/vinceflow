@@ -16,5 +16,5 @@
   |
   <a href="https://flowpix.ai">FlowPix.AI</a>
   |
-  <a href="https://x.com/intent/user?screen_name=wangvince666">@wangvince666</a>
+  <a href="https://x.com/intent/user?screen_name=hi__vince">@hi__vince</a>
 </p>
