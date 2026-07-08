@@ -1,0 +1,66 @@
+<svg width="1200" height="350" viewBox="0 0 1200 350" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">VinceFlow signal map</title>
+  <desc id="desc">A neon data pipeline from idea to agents, models, media, products, and writing.</desc>
+  <defs>
+    <linearGradient id="pipe" x1="70" y1="170" x2="1130" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB000"/>
+      <stop offset="0.25" stop-color="#00F5FF"/>
+      <stop offset="0.55" stop-color="#39FF88"/>
+      <stop offset="0.78" stop-color="#FF2BD6"/>
+      <stop offset="1" stop-color="#00F5FF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#173247" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .dash { stroke-dasharray: 12 16; animation: move 8s linear infinite; }
+      .node { animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes move { to { stroke-dashoffset: -260; } }
+      @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="350" rx="24" fill="#030711"/>
+  <rect width="1200" height="350" rx="24" fill="url(#grid)" opacity="0.85"/>
+  <rect x="1" y="1" width="1198" height="348" rx="23" stroke="#284B63" stroke-width="2"/>
+
+  <text x="54" y="56" class="mono" font-size="15" fill="#89A7B7">signal.pipeline</text>
+  <text x="54" y="88" class="mono" font-size="30" fill="#EAFBFF">IDEA TO SHIPPED SYSTEM</text>
+
+  <path class="dash" d="M92 178H1108" stroke="url(#pipe)" stroke-width="4" filter="url(#glow)"/>
+
+  <g transform="translate(96 140)">
+    <circle class="node" cx="0" cy="38" r="16" fill="#FFB000" filter="url(#glow)"/>
+    <text x="-30" y="86" class="mono" font-size="14" fill="#EAFBFF">idea</text>
+  </g>
+  <g transform="translate(286 140)">
+    <circle class="node" cx="0" cy="38" r="16" fill="#00F5FF" filter="url(#glow)"/>
+    <text x="-44" y="86" class="mono" font-size="14" fill="#EAFBFF">agent</text>
+  </g>
+  <g transform="translate(476 140)">
+    <circle class="node" cx="0" cy="38" r="16" fill="#39FF88" filter="url(#glow)"/>
+    <text x="-42" y="86" class="mono" font-size="14" fill="#EAFBFF">model</text>
+  </g>
+  <g transform="translate(666 140)">
+    <circle class="node" cx="0" cy="38" r="16" fill="#FF2BD6" filter="url(#glow)"/>
+    <text x="-38" y="86" class="mono" font-size="14" fill="#EAFBFF">media</text>
+  </g>
+  <g transform="translate(856 140)">
+    <circle class="node" cx="0" cy="38" r="16" fill="#FFB000" filter="url(#glow)"/>
+    <text x="-58" y="86" class="mono" font-size="14" fill="#EAFBFF">product</text>
+  </g>
+  <g transform="translate(1046 140)">
+    <circle class="node" cx="0" cy="38" r="16" fill="#00F5FF" filter="url(#glow)"/>
+    <text x="-50" y="86" class="mono" font-size="14" fill="#EAFBFF">writing</text>
+  </g>
+
+  <text x="54" y="306" class="mono" font-size="14" fill="#89A7B7">feedback loop: build - measure - write - refine - ship</text>
+</svg>

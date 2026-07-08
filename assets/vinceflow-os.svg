@@ -1,0 +1,149 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">VinceFlow OS boot screen</title>
+  <desc id="desc">A dense cyber control panel for VinceFlow, independent developer focused on AI agents, image generation, and product systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#02040A"/>
+      <stop offset="0.46" stop-color="#07111F"/>
+      <stop offset="1" stop-color="#02040A"/>
+    </linearGradient>
+    <linearGradient id="acid" x1="0" y1="0" x2="1200" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F5FF"/>
+      <stop offset="0.36" stop-color="#39FF88"/>
+      <stop offset="0.68" stop-color="#FF2BD6"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(903 295) rotate(90) scale(184)">
+      <stop stop-color="#00F5FF" stop-opacity="0.58"/>
+      <stop offset="0.44" stop-color="#39FF88" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#02040A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="hard-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.00 0 0 0 0 0.95 0 0 0 0 1.00 0 0 0 0.85 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#193044" stroke-width="1" opacity="0.72"/>
+    </pattern>
+    <pattern id="micro" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M10 0H0V10" stroke="#2B4A5C" stroke-width="0.5" opacity="0.28"/>
+    </pattern>
+    <clipPath id="shell">
+      <rect x="42" y="42" width="1116" height="596" rx="26"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: "Arial Black", Impact, ui-sans-serif, system-ui, sans-serif; }
+      .scan { animation: scan 5.4s linear infinite; }
+      .dash { stroke-dasharray: 9 13; animation: flow 7s linear infinite; }
+      .blink { animation: blink 1.05s steps(2, start) infinite; }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; transform-origin: center; }
+      .float-a { animation: floatA 6s ease-in-out infinite; }
+      .float-b { animation: floatB 7.5s ease-in-out infinite; }
+      @keyframes scan { from { transform: translateY(-690px); } to { transform: translateY(690px); } }
+      @keyframes flow { to { stroke-dashoffset: -220; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+      @keyframes floatA { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+      @keyframes floatB { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(10px); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="680" rx="32" fill="url(#bg)"/>
+  <rect width="1200" height="680" rx="32" fill="url(#grid)" opacity="0.88"/>
+  <rect width="1200" height="680" rx="32" fill="url(#micro)" opacity="0.9"/>
+  <rect x="1" y="1" width="1198" height="678" rx="31" stroke="url(#acid)" stroke-width="2"/>
+  <rect class="scan" x="0" y="0" width="1200" height="118" fill="url(#acid)" opacity="0.08"/>
+
+  <g clip-path="url(#shell)">
+    <circle cx="903" cy="295" r="250" fill="url(#core)"/>
+    <path class="dash" d="M88 555H262L317 500H492L555 437H684" stroke="#00F5FF" stroke-width="2" opacity="0.65"/>
+    <path class="dash" d="M680 132H805L847 174H992L1070 252" stroke="#39FF88" stroke-width="2" opacity="0.62"/>
+    <path class="dash" d="M719 567H880L923 524H1104" stroke="#FF2BD6" stroke-width="2" opacity="0.58"/>
+    <path d="M74 108H242M74 126H196M74 144H284" stroke="#28475B" stroke-width="2"/>
+    <path d="M972 78H1124M1014 96H1124M944 114H1124" stroke="#28475B" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(42 42)">
+    <rect width="1116" height="596" rx="26" fill="#050A12" opacity="0.84" stroke="#25465B"/>
+    <rect x="0" y="0" width="1116" height="46" rx="26" fill="#0B1320"/>
+    <circle cx="28" cy="23" r="6" fill="#FF4D5B"/>
+    <circle cx="50" cy="23" r="6" fill="#FFB000"/>
+    <circle cx="72" cy="23" r="6" fill="#39FF88"/>
+    <text x="98" y="29" class="mono" font-size="14" fill="#A9C7D7">VINCEFLOW_OS // github.com/vinceflow // hivince.com</text>
+    <text x="930" y="29" class="mono" font-size="13" fill="#39FF88">SYSTEM: ONLINE</text>
+  </g>
+
+  <g transform="translate(84 112)">
+    <text class="mono" x="0" y="0" font-size="18" fill="#39FF88">&gt; boot --profile vinceflow --runtime agentic</text>
+    <text class="sans" x="0" y="82" font-size="94" fill="#EAFBFF" letter-spacing="4">VINCEFLOW</text>
+    <rect x="4" y="106" width="612" height="4" rx="2" fill="url(#acid)" filter="url(#hard-glow)"/>
+    <text class="mono" x="0" y="156" font-size="22" fill="#D6E7F0">indie developer / AI agents / generative media</text>
+    <text class="mono" x="0" y="192" font-size="17" fill="#89A7B7">business -&gt; product -&gt; ops -&gt; full-stack</text>
+    <text class="mono" x="0" y="235" font-size="16" fill="#00F5FF">mission.log: convert imagination into useful shipped systems</text>
+    <text class="mono blink" x="630" y="235" font-size="24" fill="#00F5FF">_</text>
+  </g>
+
+  <g transform="translate(730 146)">
+    <rect x="0" y="0" width="350" height="312" rx="18" fill="#07101B" stroke="#2B5368"/>
+    <text x="24" y="38" class="mono" font-size="14" fill="#00F5FF">RUNTIME TOPOLOGY</text>
+    <circle cx="174" cy="158" r="86" stroke="#214A5C" stroke-width="2"/>
+    <circle cx="174" cy="158" r="56" stroke="#00F5FF" stroke-width="2" opacity="0.55"/>
+    <circle class="pulse" cx="174" cy="158" r="24" fill="#00F5FF" opacity="0.22" filter="url(#glow)"/>
+    <circle cx="174" cy="158" r="7" fill="#EAFBFF"/>
+    <g class="float-a">
+      <circle cx="174" cy="72" r="7" fill="#39FF88"/>
+      <text x="196" y="78" class="mono" font-size="13" fill="#CFEEDF">agents</text>
+    </g>
+    <g class="float-b">
+      <circle cx="88" cy="158" r="7" fill="#FF2BD6"/>
+      <text x="32" y="163" class="mono" font-size="13" fill="#F6D8F0">media</text>
+    </g>
+    <g class="float-a">
+      <circle cx="260" cy="158" r="7" fill="#FFB000"/>
+      <text x="276" y="163" class="mono" font-size="13" fill="#F4E3B0">product</text>
+    </g>
+    <g class="float-b">
+      <circle cx="174" cy="244" r="7" fill="#00F5FF"/>
+      <text x="196" y="249" class="mono" font-size="13" fill="#CFF9FF">writing</text>
+    </g>
+    <path class="dash" d="M174 79V151M95 158H167M181 158H253M174 165V237" stroke="#6FE7FF" stroke-width="2" opacity="0.8"/>
+  </g>
+
+  <g transform="translate(84 458)">
+    <rect width="996" height="116" rx="18" fill="#07101B" stroke="#24495C"/>
+    <g transform="translate(24 25)">
+      <text class="mono" font-size="13" fill="#89A7B7">KERNEL</text>
+      <text y="34" class="mono" font-size="20" fill="#EAFBFF">product founder</text>
+      <rect y="50" width="190" height="3" rx="2" fill="#39FF88"/>
+    </g>
+    <g transform="translate(270 25)">
+      <text class="mono" font-size="13" fill="#89A7B7">DAEMON</text>
+      <text y="34" class="mono" font-size="20" fill="#EAFBFF">agentic systems</text>
+      <rect y="50" width="190" height="3" rx="2" fill="#00F5FF"/>
+    </g>
+    <g transform="translate(516 25)">
+      <text class="mono" font-size="13" fill="#89A7B7">ENGINE</text>
+      <text y="34" class="mono" font-size="20" fill="#EAFBFF">creative media</text>
+      <rect y="50" width="190" height="3" rx="2" fill="#FF2BD6"/>
+    </g>
+    <g transform="translate(762 25)">
+      <text class="mono" font-size="13" fill="#89A7B7">SHIP</text>
+      <text y="34" class="mono" font-size="20" fill="#EAFBFF">FlowPix.AI</text>
+      <rect y="50" width="190" height="3" rx="2" fill="#FFB000"/>
+    </g>
+  </g>
+
+  <text x="84" y="616" class="mono" font-size="13" fill="#5F7F90">0xA1: build useful things // 0xB2: keep signal sharp // 0xC3: write the hard-earned parts</text>
+</svg>
